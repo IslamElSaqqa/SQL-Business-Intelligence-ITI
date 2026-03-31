@@ -1,0 +1,5 @@
+Crs_ID,Crs_Name,Crs_Duration,Top_Name,LoweredCase_CrsName
+1100,Win_XP,20,Operating System,win_xp
+700,Web Service,20,Web,web service
+1200,Photoshop,30,Design,photoshop
+100,HTML,20,Web,html

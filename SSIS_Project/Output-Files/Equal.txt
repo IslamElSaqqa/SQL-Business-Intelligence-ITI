@@ -1,0 +1,2 @@
+Crs_ID,Crs_Name,Crs_Duration,Top_Name,LoweredCase_CrsName
+1200,Photoshop,30,Design,photoshop
